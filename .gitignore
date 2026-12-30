@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ML models and datasets
+models/
+datasets/
+data/raw/
+*.pkl
+*.joblib
+
+# Vector databases
+chroma_db/
+qdrant_storage/
+faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db
